@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="500px" height="500px" viewBox="0 0 500 500" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 61 (89581) - https://sketch.com -->
+    <title>Icon</title>
+    <desc>Created with Sketch.</desc>
+    <g id="Icon" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Logo" transform="translate(140.000000, 178.000000)">
+            <g id="Window">
+                <rect id="Frame" fill="#262A29" x="0" y="0" width="220" height="144" rx="8"></rect>
+                <circle id="Close" fill="#EA4334" cx="177" cy="15" r="5"></circle>
+                <circle id="Minimize" fill="#FBBC06" cx="191" cy="15" r="5"></circle>
+                <circle id="Maximize" fill="#34A852" cx="205" cy="15" r="5"></circle>
+            </g>
+            <g id="Source-Code" transform="translate(29.000000, 27.000000)">
+                <rect id="Code" fill="#6F7574" x="10" y="16" width="26" height="10" rx="5"></rect>
+                <rect id="Code" fill="#FBBC06" x="40" y="16" width="91" height="10" rx="5"></rect>
+                <rect id="Code" fill="#6F7574" x="10" y="80" width="41" height="10" rx="5"></rect>
+                <rect id="Code" fill="#EA4334" x="0" y="32" width="72" height="10" rx="5"></rect>
+                <rect id="Code" fill="#EA4334" x="0" y="0" width="55" height="10" rx="5"></rect>
+                <rect id="Code" fill="#34A852" x="10" y="48" width="72" height="10" rx="5"></rect>
+                <rect id="Code" fill="#34A852" x="86" y="48" width="36" height="10" rx="5"></rect>
+                <rect id="Code" fill="#6F7574" x="55" y="80" width="21" height="10" rx="5"></rect>
+                <rect id="Code" fill="#34A852" x="80" y="80" width="72" height="10" rx="5"></rect>
+                <rect id="Code" fill="#4185F4" x="10" y="64" width="79" height="10" rx="5"></rect>
+                <rect id="Code" fill="#4185F4" x="93" y="64" width="33" height="10" rx="5"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,1619 @@
+%!PS-Adobe-3.0 EPSF-3.0
+%APL_DSC_Encoding: UTF8
+%APLProducer: (Version 10.15.1 (Build 19B88) Quartz PS Context)
+%%Title: (Unknown)
+%%Creator: (Unknown)
+%%CreationDate: (Unknown)
+%%For: (Unknown)
+%%DocumentData: Clean7Bit
+%%LanguageLevel: 2
+%%Pages: 1
+%%BoundingBox: 0 0 640 370
+%%EndComments
+%%BeginProlog
+%%BeginFile: cg-pdf.ps
+%%Copyright: Copyright 2000-2004 Apple Computer Incorporated.
+%%Copyright: All Rights Reserved.
+currentpacking true setpacking
+/cg_md 141 dict def
+cg_md begin
+/L3? languagelevel 3 ge def
+/bd{bind def}bind def
+/ld{load def}bd
+/xs{exch store}bd
+/xd{exch def}bd
+/cmmtx matrix def
+mark
+/sc/setcolor
+/scs/setcolorspace
+/dr/defineresource
+/fr/findresource
+/T/true
+/F/false
+/d/setdash
+/w/setlinewidth
+/J/setlinecap
+/j/setlinejoin
+/M/setmiterlimit
+/i/setflat
+/rc/rectclip
+/rf/rectfill
+/rs/rectstroke
+/f/fill
+/f*/eofill
+/sf/selectfont
+/s/show
+%/as/ashow
+/xS/xshow
+/yS/yshow
+/xyS/xyshow
+/S/stroke
+/m/moveto
+/l/lineto
+/c/curveto
+/h/closepath
+/n/newpath
+/q/gsave
+/Q/grestore
+counttomark 2 idiv
+%dup (number of ld's = )print == flush	% *** how many 
+{ld}repeat pop
+/SC{	% CSname
+    /ColorSpace fr scs
+}bd
+/sopr /setoverprint where{pop/setoverprint}{/pop}ifelse ld
+/soprm /setoverprintmode where{pop/setoverprintmode}{/pop}ifelse ld
+/cgmtx matrix def
+/sdmtx{cgmtx currentmatrix pop}bd
+/CM {cgmtx setmatrix}bd		% pop the ctm: our gstate ctm on host is now identity
+/cm {cmmtx astore CM concat}bd	% reset the matrix and then concat
+/W{clip newpath}bd
+/W*{eoclip newpath}bd
+
+statusdict begin product end dup (HP) anchorsearch{
+    pop pop pop	% pop off the search results
+    true
+}{
+    pop	% previous search result
+   (hp) anchorsearch{
+	pop pop true
+    }{
+	pop false
+    }ifelse
+}ifelse
+
+{	% HP is the product: we use this method of stroking because of a bug in their clone printers with certain T3 fonts
+    { 
+	{ % charCode Wx Wy
+	    pop pop % charCode
+	    (0)dup 0 4 -1 roll put
+	    F charpath
+	}cshow
+    }
+}{
+    {F charpath}
+}ifelse
+/cply exch bd
+/cps {cply stroke}bd
+/pgsave 0 def
+/bp{/pgsave save store}bd
+/ep{pgsave restore showpage}def		% dont' bind
+/re{4 2 roll m 1 index 0 rlineto 0 exch rlineto neg 0 rlineto h}bd
+
+/scrdict 10 dict def
+/scrmtx matrix def
+/patarray 0 def
+/createpat{patarray 3 1 roll put}bd
+/makepat{
+scrmtx astore pop
+gsave
+initgraphics
+CM 
+patarray exch get
+scrmtx
+makepattern
+grestore
+setpattern
+}bd
+
+/cg_BeginEPSF{
+    userdict save/cg_b4_Inc_state exch put
+    userdict/cg_endepsf/cg_EndEPSF load put
+    count userdict/cg_op_count 3 -1 roll put 
+    countdictstack dup array dictstack userdict/cg_dict_array 3 -1 roll put
+    3 sub{end}repeat
+    /showpage {} def
+    0 setgray 0 setlinecap 1 setlinewidth 0 setlinejoin
+    10 setmiterlimit [] 0 setdash newpath
+    false setstrokeadjust false setoverprint	% don't use F
+}bd
+/cg_EndEPSF{
+  countdictstack 3 sub { end } repeat
+  cg_dict_array 3 1 index length 3 sub getinterval
+  {begin}forall
+  count userdict/cg_op_count get sub{pop}repeat
+  userdict/cg_b4_Inc_state get restore
+  F setpacking
+}bd
+
+/cg_biproc{currentfile/RunLengthDecode filter}bd
+/cg_aiproc{currentfile/ASCII85Decode filter/RunLengthDecode filter}bd
+/ImageDataSource 0 def
+L3?{
+    /cg_mibiproc{pop pop/ImageDataSource{cg_biproc}def}bd
+    /cg_miaiproc{pop pop/ImageDataSource{cg_aiproc}def}bd
+}{
+    /ImageBandMask 0 def
+    /ImageBandData 0 def
+    /cg_mibiproc{
+	string/ImageBandMask xs
+	string/ImageBandData xs
+	/ImageDataSource{[currentfile/RunLengthDecode filter dup ImageBandMask/readstring cvx
+	    /pop cvx dup ImageBandData/readstring cvx/pop cvx]cvx bind}bd
+    }bd
+    /cg_miaiproc{	
+	string/ImageBandMask xs
+	string/ImageBandData xs
+	/ImageDataSource{[currentfile/ASCII85Decode filter/RunLengthDecode filter
+	    dup ImageBandMask/readstring cvx
+	    /pop cvx dup ImageBandData/readstring cvx/pop cvx]cvx bind}bd
+    }bd
+}ifelse
+/imsave 0 def
+/BI{save/imsave xd mark}bd
+/EI{imsave restore}bd
+/ID{
+counttomark 2 idiv
+dup 2 add	% leave room for imagetype and imagematrix
+dict begin
+{def} repeat
+pop		% remove mark
+/ImageType 1 def
+/ImageMatrix[Width 0 0 Height neg 0 Height]def
+currentdict dup/ImageMask known{ImageMask}{F}ifelse exch
+% currentdict on stack
+L3?{
+    dup/MaskedImage known
+    { 
+	pop
+	<<
+	    /ImageType 3
+	    /InterleaveType 2
+	    /DataDict currentdict
+	    /MaskDict
+	    <<  /ImageType 1
+		/Width Width
+		/Height Height
+		/ImageMatrix ImageMatrix
+		/BitsPerComponent 1
+		/Decode [0 1]
+		currentdict/Interpolate known
+		{/Interpolate Interpolate}if
+	    >>
+	>>
+    }if
+}if
+exch
+{imagemask}{image}ifelse	
+end	% pop imagedict from dict stack
+}bd
+
+/cguidfix{statusdict begin mark version end
+{cvr}stopped{cleartomark 0}{exch pop}ifelse
+2012 lt{dup findfont dup length dict begin
+{1 index/FID ne 2 index/UniqueID ne and
+{def} {pop pop} ifelse}forall
+currentdict end definefont pop
+}{pop}ifelse
+}bd
+/t_array 0 def
+/t_i 0 def
+/t_c 1 string def
+/x_proc{ % x y
+    exch t_array t_i get add exch moveto
+    /t_i t_i 1 add store
+}bd
+/y_proc{ % x y
+    t_array t_i get add moveto
+    /t_i t_i 1 add store
+}bd
+/xy_proc{
+        % x y
+	t_array t_i 2 copy 1 add get 3 1 roll get 
+	4 -1 roll add 3 1 roll add moveto
+	/t_i t_i 2 add store
+}bd
+/sop 0 def		% don't bind sop
+/cp_proc/x_proc ld 	% default moveto proc is for xwidths only
+/base_charpath		% string array
+{
+    /t_array xs
+    /t_i 0 def
+    { % char
+	t_c 0 3 -1 roll put
+        currentpoint
+	t_c cply sop
+        cp_proc
+    }forall
+    /t_array 0 def
+}bd
+/sop/stroke ld		% default sop is stroke. Done here so we don't bind in /base_charpath 
+
+% default sop is stroke
+/nop{}def
+/xsp/base_charpath ld
+/ysp{/cp_proc/y_proc ld base_charpath/cp_proc/x_proc ld}bd
+/xysp{/cp_proc/xy_proc ld base_charpath/cp_proc/x_proc ld}bd
+/xmp{/sop/nop ld /cp_proc/x_proc ld base_charpath/sop/stroke ld}bd
+/ymp{/sop/nop ld /cp_proc/y_proc ld base_charpath/sop/stroke ld}bd
+/xymp{/sop/nop ld /cp_proc/xy_proc ld base_charpath/sop/stroke ld}bd
+/refnt{ % newname encoding fontname
+findfont dup length dict copy dup
+/Encoding 4 -1 roll put 
+definefont pop
+}bd
+/renmfont{ % newname fontname
+findfont dup length dict copy definefont pop
+}bd
+
+L3? dup dup{save exch}if
+
+% languagelevel2 ONLY code goes here
+
+/Range 0 def
+/DataSource 0 def
+/val 0 def
+/nRange 0 def
+/mulRange 0 def
+/d0 0 def
+/r0 0 def
+/di 0 def
+/ri 0 def
+/a0 0 def
+/a1 0 def
+/r1 0 def
+/r2 0 def
+/dx 0 def
+/Nsteps 0 def
+/sh3tp 0 def
+/ymax 0 def
+/ymin 0 def
+/xmax 0 def
+/xmin 0 def
+
+/setupFunEval % funDict -- 	% this calculates and sets up a function dict for evaulation.
+{
+    begin
+	/nRange Range length 2 idiv store
+	/mulRange   % precompute the range data needed to map a sample value from the table to a range value
+		    % this data looks like [ range0mul range0min range1mul range1min ... rangeN-1mul rangeN-1min ]
+	[ 
+	    0 1 nRange 1 sub
+	    { % index
+		    2 mul/nDim2 xd		% 2*dimension# we are dealing with
+		    Range nDim2 get		% ymin
+		    Range nDim2 1 add get	% ymin ymax 
+		    1 index sub			% ymin (ymax-ymin)
+						% xmin = 0, xmax = 255 (2^bitspersample - 1)
+		    255 div			% ymin (ymax-ymin)/(xmax - xmin)
+		    exch			% (ymax-ymin)/(xmax - xmin) ymin
+	    }for
+	]store
+    end
+}bd
+
+/FunEval % val1 fundict -> comp1 comp2 ... compN
+{
+    begin
+	% the value passed in is the base index into the table
+	nRange mul /val xd	% compute the actual index to the table
+				% since there are nRange entries per base index
+	0 1 nRange 1 sub
+	{
+	    dup 2 mul/nDim2 xd % dim
+	    val	% base value to use to do our lookup
+	    add DataSource exch get %  lookedupval
+	    mulRange nDim2 get mul 	% lookedupval*(ymax-ymin)/(xmax-xmin)
+	    mulRange nDim2 1 add get % lookedupval*(ymax-ymin)/(xmax-xmin) ymin
+	    add % interpolated result
+	}for	% comp1 comp2 ... compN
+    end
+}bd
+
+/max % a b -> max(a, b)
+{
+	2 copy lt
+	{exch pop}{pop}ifelse
+}bd
+
+/sh2
+{	% emulation of shading type 2. Assumes shading dictionary is top dictionary on the dict stack
+	/Coords load aload pop 	% x0 y0 x1 y1
+	3 index 3 index translate	% origin is now at beginning point of shading
+					% x0 y0 x1 y1
+	3 -1 roll sub	% x0 x1 y1-y0
+	3 1 roll exch 	% y1-y0 x1 x0
+	sub				% y1-y0 x1-x0
+	2 copy
+	dup mul exch dup mul add sqrt	% length of segment between two points
+	dup
+	scale  
+	atan	% atan (dy/dx)
+	%dup (rotation angle = )print ==
+	rotate		% now line between 0,0 and 1,0 is the line perpendicular to which the axial lines are drawn					
+	
+	/Function load setupFunEval	% may need to setup function dictionary by calling setupFunEval
+	
+	% this is now specific to axial shadings. Compute the maximum bounds to fill
+	clippath {pathbbox}stopped {0 0 0 0}if newpath 	% x0 y0 x1 y1
+	/ymax xs
+	/xmax xs
+	/ymin xs
+	/xmin xs
+	currentdict/Extend known
+	{
+		/Extend load 0 get
+		{	
+			0/Function load FunEval sc	% evaluate the function to get a color and set it
+			xmin ymin xmin abs ymax ymin sub rectfill
+		}if
+	}if
+	% paint the rects. The sampling frequency is that of our table
+	/Nsteps/Function load/Size get 0 get 1 sub store
+	/dx 1 Nsteps div store
+	gsave
+		/di ymax ymin sub store
+		/Function load
+		% loop Nsteps + 1 times, incrementing the index by 1 each time
+		0 1 Nsteps
+		{
+			1 index FunEval sc
+			0 ymin dx di rectfill
+			dx 0 translate
+		}for
+		pop	% pop our function
+	grestore	% origin is back to start point
+	currentdict/Extend known
+	{
+		/Extend load 1 get
+		{	
+			Nsteps/Function load FunEval sc	% last element
+			1 ymin xmax 1 sub abs ymax ymin sub rectfill
+		}if
+	}if
+}bd
+
+/shp	% this paints our shape for shading type 3
+{	% x1 r1 x0 r0 -
+	4 copy
+
+	% fill interior arc
+	dup 0 gt{
+		0 exch a1 a0 arc
+	}{
+		pop 0 moveto
+	}ifelse
+
+	dup 0 gt{
+		0 exch a0 a1 arcn
+	}{
+		pop 0 lineto
+	}ifelse
+	
+	fill
+
+	% fill exterior arc
+	dup 0 gt{
+		0 exch a0 a1 arc
+	}{
+		pop 0 moveto
+	}ifelse
+
+	dup 0 gt{
+		0 exch a1 a0 arcn
+	}{
+		pop 0 lineto
+	}ifelse
+	
+	fill
+}bd
+
+/calcmaxs
+{	% calculate maximum distance vector from origin to corner points
+	% of bbox
+	xmin dup mul ymin dup mul add sqrt		% (xmin2 + ymin2)
+	xmax dup mul ymin dup mul add sqrt		% (xmax2 + ymin2)
+	xmin dup mul ymax dup mul add sqrt		% (xmin2 + ymax2)
+	xmax dup mul ymax dup mul add sqrt		% (xmax2 + ymax2)
+	max max max								% maximum value
+}bd
+
+/sh3
+{	% emulation of shading type 3. Assumes shading dictionary is top dictionary on the dict stack
+	/Coords load aload pop 	% x0 y0 r1 x1 y1 r2
+	5 index 5 index translate	% origin is now at first circle origin
+	3 -1 roll 6 -1 roll sub		% y0 r1 y1 r2 dx
+	3 -1 roll 5 -1 roll sub		% r1 r2 dx dy
+	2 copy dup mul exch dup mul add sqrt
+	/dx xs						% r1 r2 dx dy
+	2 copy 0 ne exch 0 ne or
+	{
+		% r1 r2 dx dy
+		exch atan rotate	% we are now rotated so dy is zero and positive values of dx move us as expected
+	}{
+		pop pop
+	}ifelse
+	% r1 r2		
+	/r2 xs
+	/r1 xs
+	/Function load 
+	dup/Size get 0 get 1 sub	% this is the size of our table minus 1
+	/Nsteps xs		% at some point we should optimize this better so NSteps is based on needed steps for the device
+	setupFunEval		% may need to setup function dictionary by calling setupFunEval
+	% determine the case:
+	% case 0: circle1 inside circle2
+	% case 1: circle 2 inside circle 1
+	% case 2: r1 = r2 
+	% case 3: r1 != r2
+	dx r2 add r1 lt{
+		% circle 2 inside of circle 1
+		0 
+	}{
+		dx r1 add r2 le
+		{ % circle 1 inside of circle 2
+			1
+		}{ % circles don't contain each other
+			r1 r2 eq
+			{	% equal
+				2
+			}{ % r1 != r2
+				3
+			}ifelse		
+		}ifelse
+	}ifelse
+	/sh3tp xs		% sh3tp has the number of our different cases
+	clippath {pathbbox}stopped {0 0 0 0}if 
+	newpath 	% x0 y0 x1 y1
+	/ymax xs
+	/xmax xs
+	/ymin xs
+	/xmin xs
+
+	% Arc angle atan( sqrt((dx*dx + dy*dy) - dr*dr), dr)
+	dx dup mul r2 r1 sub dup mul sub dup 0 gt
+	{
+		sqrt r2 r1 sub atan
+		/a0 exch 180 exch sub store 
+		/a1 a0 neg store 
+	}{
+		pop
+		/a0 0 store
+		/a1 360 store		
+	}ifelse		
+
+	currentdict/Extend known
+	{
+		/Extend load 0 get r1 0 gt and	% no need to extend if the radius of the first end is 0
+		{	
+			0/Function load FunEval sc	% evaluate the function to get a color and set it
+			% case 0: circle1 inside circle2
+			% case 1: circle 2 inside circle 1
+			% case 2: circles don't contain each other and r1 == r2
+			% case 3: circles don't contain each other and r1 != r2
+			{ 
+				{	% case 0
+					dx 0 r1 360 0 arcn
+					xmin ymin moveto
+					xmax ymin lineto
+					xmax ymax lineto
+					xmin ymax lineto
+					xmin ymin lineto
+					eofill		% for the bigger radius we fill everything except our circle
+				}
+				{	% case 1
+					r1 0 gt{0 0 r1 0 360 arc fill}if
+				}
+				{	% case 2
+					% r1 == r2, extend 0
+					% r3 = r, x3 = -(abs(minx) + r), x1 = 0
+				
+					% x(i+1) r(i+1) x(i) r(i) shp
+					0 r1 xmin abs r1 add neg r1 shp
+				}
+				{	% case 3
+					% no containment, r1 != r2
+				
+					r2 r1 gt{	% the endpoint we are drawing is that with a circle of zero radius
+						% x(i+1) r(i+1) x(i) r(i) shp
+						0 r1
+						r1 neg r2 r1 sub div dx mul	% this is point of beginning circle
+						0	% point of ending circle
+						shp	% takes x(i+1) r(i+1) x(i) r(i)
+					}{	% the first circle is the bigger of the two
+						% we find a circle on our line which is outside the bbox in the
+						% negative direction
+						% x(i+1) r(i+1) x(i) r(i) shp
+						0 r1 calcmaxs	% 0 r1 maxs
+						dup
+						% calculating xs: (-(maxs+r2)*x2)/(x2-(r1-r2))
+						r2 add dx mul dx r1 r2 sub sub div
+						neg				% maxs xs'
+						exch 1 index	% xs' maxs xs'
+						abs exch sub
+						shp
+					}ifelse
+				} 
+			}sh3tp get exec	% execute the extend at beginning proc for our shading type
+		}if
+	}if
+
+	% now do the shading
+	/d0 0 store
+	/r0 r1 store
+	/di dx Nsteps div store
+	/ri r2 r1 sub Nsteps div store 
+	/Function load 
+	0 1 Nsteps
+	{	% function t(i)
+		1 index FunEval sc
+		d0 di add r0 ri add d0 r0 shp
+		{
+		% fill interior arc
+		d0 0 r0 a1 a0 arc
+		d0 di add 0 r0 ri add a0 a1 arcn
+		fill
+		
+		% fill exterior arc
+		d0 0 r0 a0 a1 arc
+		d0 di add 0 r0 ri add a1 a0 arcn
+		fill
+		}pop
+		
+		% advance to next
+		/d0 d0 di add store
+		/r0 r0 ri add store
+	}for
+	pop	% pop our function dict
+
+	% handle Extend
+	currentdict/Extend known
+	{
+		/Extend load 1 get r2 0 gt and	% no need to extend if the radius of the last end is 0
+		{	
+			Nsteps/Function load FunEval sc	% last element
+			% case 0: circle1 inside circle2
+			% case 1: circle 2 inside circle 1
+			% case 2: circles don't contain each other and r1 == r2
+			% case 3: circles don't contain each other and r1 != r2
+			{ 
+				{
+					dx 0 r2 0 360 arc fill
+				} 
+				{
+					dx 0 r2 360 0 arcn
+					xmin ymin moveto
+					xmax ymin lineto
+					xmax ymax lineto
+					xmin ymax lineto
+					xmin ymin lineto
+					eofill		% for the bigger radius we fill everything except our circle
+				} 
+				{	% r1 == r2, extend 1
+					% r3 = r, x3 = (abs(xmax) + r), x1 = dx
+					% x(i+1) r(i+1) x(i) r(i) shp
+					xmax abs r1 add r1 dx r1 shp
+				}	
+				{	% no containment, r1 != r2
+			
+					r2 r1 gt{
+						% we find a circle on our line which is outside the bbox in the
+						% positive direction
+						% x(i+1) r(i+1) x(i) r(i) shp
+						calcmaxs dup	% maxs maxs
+						% calculating xs: ((maxs+r1)*x2)/(x2-(r2-r1))
+						r1 add dx mul dx r2 r1 sub sub div	% maxs xs
+						exch 1 index	% xs maxs xs
+						exch sub
+						dx r2
+						shp
+					}{	% the endpoint we are drawing is that with a circle of zero radius
+						% x(i+1) r(i+1) x(i) r(i) shp
+						r1 neg r2 r1 sub div dx mul	% this is point of ending circle
+						0		% radius of ending circle
+						dx 		% point of starting circle
+						r2		% radius of starting circle
+						shp
+					}ifelse
+				}
+			}			
+			sh3tp get exec	% execute the extend at end proc for our shading type
+		}if
+	}if
+}bd
+/sh		% emulation of shfill operator for type 2 and type 3 shadings based on type 0 functions
+{	% shadingDict --
+	begin
+		/ShadingType load dup dup 2 eq exch 3 eq or
+		{	% shadingtype
+			gsave
+				newpath
+				/ColorSpace load scs
+				currentdict/BBox known
+				{
+					/BBox load aload pop	% llx lly urx ury
+					2 index sub				% llx lly urx ury-lly
+					3 index					% llx lly urx ury-lly llx
+					3 -1 roll exch sub 
+					exch rectclip
+				}if
+				2 eq
+				{sh2}{sh3}ifelse
+			grestore
+		}{
+			% shadingtype
+			pop 
+			(DEBUG: shading type unimplemented\n)print flush
+		}ifelse
+	end
+}bd
+
+% end of language level 2 ONLY code
+
+{restore}if not dup{save exch}if
+% languagelevel3 ONLY code goes here
+	L3?{	% we do these loads conditionally or else they will fail on a level 2 printer
+		/sh/shfill ld
+		/csq/clipsave ld
+		/csQ/cliprestore ld
+	}if
+{restore}if
+
+%currentdict dup maxlength exch length sub (number of extra slots in md = )print == flush	% *** how many entries are free
+end
+setpacking
+% count 0 ne { pstack(***extras on stack during prolog execution***\n)print flush}if	% *** BARK if anything is left on stack
+%%EndFile
+%%EndProlog
+%%BeginSetup
+%%EndSetup
+%%Page: 1 1
+%%PageBoundingBox: 0 0 640 370
+%%BeginPageSetup
+cg_md begin
+bp
+sdmtx
+[ /CIEBasedABC 4 dict dup begin 
+/WhitePoint [ 0.9505 1.0000 1.0891 ] def 
+/DecodeABC [ 
+{ 1.0 0.0 3 -1 roll 1 index 1 index le { exch pop} { pop } ifelse 
+ 1 index 1 index ge { exch pop } { pop } ifelse < 
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000001010101010101010101010101
+0101010101010101010101010101010101010101010101020202020202020202
+0202020202020202020202020202020202030303030303030303030303030303
+0303030303030304040404040404040404040404040404040404050505050505
+0505050505050505050506060606060606060606060606060607070707070707
+0707070707070708080808080808080808080808090909090909090909090909
+0a0a0a0a0a0a0a0a0a0a0a0b0b0b0b0b0b0b0b0b0b0b0c0c0c0c0c0c0c0c0c0c
+0d0d0d0d0d0d0d0d0d0d0e0e0e0e0e0e0e0e0e0f0f0f0f0f0f0f0f0f10101010
+1010101010111111111111111112121212121212121313131313131313141414
+1414141414151515151515151616161616161616171717171717171818181818
+18181919191919191a1a1a1a1a1a1a1b1b1b1b1b1b1c1c1c1c1c1c1c1d1d1d1d
+1d1d1e1e1e1e1e1e1f1f1f1f1f1f202020202020212121212121222222222223
+2323232323242424242425252525252526262626262727272727282828282829
+292929292a2a2a2a2a2b2b2b2b2b2c2c2c2c2c2d2d2d2d2d2e2e2e2e2e2f2f2f
+2f2f303030303131313131323232323333333333343434343535353535363636
+36373737373838383839393939393a3a3a3a3b3b3b3b3c3c3c3c3d3d3d3d3e3e
+3e3e3f3f3f3f4040404041414141424242424343434444444445454545464646
+4647474748484848494949494a4a4a4b4b4b4b4c4c4c4d4d4d4d4e4e4e4f4f4f
+4f50505051515151525252535353535454545555555656565657575758585859
+59595a5a5a5a5b5b5b5c5c5c5d5d5d5e5e5e5f5f5f6060606061616162626263
+63636464646565656666666767676868686969696a6a6a6b6b6b6c6c6d6d6d6e
+6e6e6f6f6f707070717171727273737374747475757576767677777878787979
+797a7a7b7b7b7c7c7c7d7d7e7e7e7f7f7f808081818182828283838484848585
+86868687878888888989898a8a8b8b8b8c8c8d8d8d8e8e8f8f90909091919292
+9293939494949595969697979798989999999a9a9b9b9c9c9c9d9d9e9e9f9f9f
+a0a0a1a1a2a2a3a3a3a4a4a5a5a6a6a6a7a7a8a8a9a9aaaaabababacacadadae
+aeafafb0b0b0b1b1b2b2b3b3b4b4b5b5b6b6b6b7b7b8b8b9b9bababbbbbcbcbd
+bdbebebebfbfc0c0c1c1c2c2c3c3c4c4c5c5c6c6c7c7c8c8c9c9cacacbcbcccc
+cdcdcececfcfd0d0d1d1d2d2d3d3d4d4d5d5d6d6d7d7d8d8d9d9dadadbdcdcdd
+dddededfdfe0e0e1e1e2e2e3e3e4e4e5e6e6e7e7e8e8e9e9eaeaebebecededee
+eeefeff0f0f1f1f2f3f3f4f4f5f5f6f6f7f8f8f9f9fafafbfcfcfdfdfefeffff
+>  dup length 1 sub 3 -1 roll mul dup dup floor cvi exch ceiling 
+ cvi 3 index exch get 4 -1 roll 3 -1 roll get
+ dup 3 1 roll sub 3 -1 roll dup floor cvi sub mul add 255 div } bind 
+
+{ 1.0 0.0 3 -1 roll 1 index 1 index le { exch pop} { pop } ifelse 
+ 1 index 1 index ge { exch pop } { pop } ifelse < 
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000001010101010101010101010101
+0101010101010101010101010101010101010101010101020202020202020202
+0202020202020202020202020202020202030303030303030303030303030303
+0303030303030304040404040404040404040404040404040404050505050505
+0505050505050505050506060606060606060606060606060607070707070707
+0707070707070708080808080808080808080808090909090909090909090909
+0a0a0a0a0a0a0a0a0a0a0a0b0b0b0b0b0b0b0b0b0b0b0c0c0c0c0c0c0c0c0c0c
+0d0d0d0d0d0d0d0d0d0d0e0e0e0e0e0e0e0e0e0f0f0f0f0f0f0f0f0f10101010
+1010101010111111111111111112121212121212121313131313131313141414
+1414141414151515151515151616161616161616171717171717171818181818
+18181919191919191a1a1a1a1a1a1a1b1b1b1b1b1b1c1c1c1c1c1c1c1d1d1d1d
+1d1d1e1e1e1e1e1e1f1f1f1f1f1f202020202020212121212121222222222223
+2323232323242424242425252525252526262626262727272727282828282829
+292929292a2a2a2a2a2b2b2b2b2b2c2c2c2c2c2d2d2d2d2d2e2e2e2e2e2f2f2f
+2f2f303030303131313131323232323333333333343434343535353535363636
+36373737373838383839393939393a3a3a3a3b3b3b3b3c3c3c3c3d3d3d3d3e3e
+3e3e3f3f3f3f4040404041414141424242424343434444444445454545464646
+4647474748484848494949494a4a4a4b4b4b4b4c4c4c4d4d4d4d4e4e4e4f4f4f
+4f50505051515151525252535353535454545555555656565657575758585859
+59595a5a5a5a5b5b5b5c5c5c5d5d5d5e5e5e5f5f5f6060606061616162626263
+63636464646565656666666767676868686969696a6a6a6b6b6b6c6c6d6d6d6e
+6e6e6f6f6f707070717171727273737374747475757576767677777878787979
+797a7a7b7b7b7c7c7c7d7d7e7e7e7f7f7f808081818182828283838484848585
+86868687878888888989898a8a8b8b8b8c8c8d8d8d8e8e8f8f90909091919292
+9293939494949595969697979798989999999a9a9b9b9c9c9c9d9d9e9e9f9f9f
+a0a0a1a1a2a2a3a3a3a4a4a5a5a6a6a6a7a7a8a8a9a9aaaaabababacacadadae
+aeafafb0b0b0b1b1b2b2b3b3b4b4b5b5b6b6b6b7b7b8b8b9b9bababbbbbcbcbd
+bdbebebebfbfc0c0c1c1c2c2c3c3c4c4c5c5c6c6c7c7c8c8c9c9cacacbcbcccc
+cdcdcececfcfd0d0d1d1d2d2d3d3d4d4d5d5d6d6d7d7d8d8d9d9dadadbdcdcdd
+dddededfdfe0e0e1e1e2e2e3e3e4e4e5e6e6e7e7e8e8e9e9eaeaebebecededee
+eeefeff0f0f1f1f2f3f3f4f4f5f5f6f6f7f8f8f9f9fafafbfcfcfdfdfefeffff
+>  dup length 1 sub 3 -1 roll mul dup dup floor cvi exch ceiling 
+ cvi 3 index exch get 4 -1 roll 3 -1 roll get
+ dup 3 1 roll sub 3 -1 roll dup floor cvi sub mul add 255 div } bind 
+
+{ 1.0 0.0 3 -1 roll 1 index 1 index le { exch pop} { pop } ifelse 
+ 1 index 1 index ge { exch pop } { pop } ifelse < 
+0000000000000000000000000000000000000000000000000000000000000000
+0000000000000000000000000000000000000001010101010101010101010101
+0101010101010101010101010101010101010101010101020202020202020202
+0202020202020202020202020202020202030303030303030303030303030303
+0303030303030304040404040404040404040404040404040404050505050505
+0505050505050505050506060606060606060606060606060607070707070707
+0707070707070708080808080808080808080808090909090909090909090909
+0a0a0a0a0a0a0a0a0a0a0a0b0b0b0b0b0b0b0b0b0b0b0c0c0c0c0c0c0c0c0c0c
+0d0d0d0d0d0d0d0d0d0d0e0e0e0e0e0e0e0e0e0f0f0f0f0f0f0f0f0f10101010
+1010101010111111111111111112121212121212121313131313131313141414
+1414141414151515151515151616161616161616171717171717171818181818
+18181919191919191a1a1a1a1a1a1a1b1b1b1b1b1b1c1c1c1c1c1c1c1d1d1d1d
+1d1d1e1e1e1e1e1e1f1f1f1f1f1f202020202020212121212121222222222223
+2323232323242424242425252525252526262626262727272727282828282829
+292929292a2a2a2a2a2b2b2b2b2b2c2c2c2c2c2d2d2d2d2d2e2e2e2e2e2f2f2f
+2f2f303030303131313131323232323333333333343434343535353535363636
+36373737373838383839393939393a3a3a3a3b3b3b3b3c3c3c3c3d3d3d3d3e3e
+3e3e3f3f3f3f4040404041414141424242424343434444444445454545464646
+4647474748484848494949494a4a4a4b4b4b4b4c4c4c4d4d4d4d4e4e4e4f4f4f
+4f50505051515151525252535353535454545555555656565657575758585859
+59595a5a5a5a5b5b5b5c5c5c5d5d5d5e5e5e5f5f5f6060606061616162626263
+63636464646565656666666767676868686969696a6a6a6b6b6b6c6c6d6d6d6e
+6e6e6f6f6f707070717171727273737374747475757576767677777878787979
+797a7a7b7b7b7c7c7c7d7d7e7e7e7f7f7f808081818182828283838484848585
+86868687878888888989898a8a8b8b8b8c8c8d8d8d8e8e8f8f90909091919292
+9293939494949595969697979798989999999a9a9b9b9c9c9c9d9d9e9e9f9f9f
+a0a0a1a1a2a2a3a3a3a4a4a5a5a6a6a6a7a7a8a8a9a9aaaaabababacacadadae
+aeafafb0b0b0b1b1b2b2b3b3b4b4b5b5b6b6b6b7b7b8b8b9b9bababbbbbcbcbd
+bdbebebebfbfc0c0c1c1c2c2c3c3c4c4c5c5c6c6c7c7c8c8c9c9cacacbcbcccc
+cdcdcececfcfd0d0d1d1d2d2d3d3d4d4d5d5d6d6d7d7d8d8d9d9dadadbdcdcdd
+dddededfdfe0e0e1e1e2e2e3e3e4e4e5e6e6e7e7e8e8e9e9eaeaebebecededee
+eeefeff0f0f1f1f2f3f3f4f4f5f5f6f6f7f8f8f9f9fafafbfcfcfdfdfefeffff
+>  dup length 1 sub 3 -1 roll mul dup dup floor cvi exch ceiling 
+ cvi 3 index exch get 4 -1 roll 3 -1 roll get
+ dup 3 1 roll sub 3 -1 roll dup floor cvi sub mul add 255 div } bind 
+] def 
+/MatrixABC [ 0.4124 0.2126 0.0193 0.3576 0.7151 0.1192 0.1805 0.0722 0.9508 ] def 
+/RangeLMN [ 0.0 0.9505 0.0 1.0000 0.0 1.0891 ] def 
+end ] /Cs1 exch/ColorSpace dr pop
+%%EndPageSetup
+0.60000002 i
+/Cs1 SC
+0.43720862 0.46062613 0.45569035 sc
+q
+30 51.919998 m
+24.453306 51.919998 19.38669 53.239986 14.8 55.880001 c
+10.21331 58.520012 6.6000133 62.119976 3.96 66.68 c
+1.3199868 71.240021 0 76.293304 0 81.839996 c
+0 87.386696 1.3199868 92.43998 3.96 97 c
+6.6000133 101.56002 10.21331 105.15999 14.8 107.8 c
+19.38669 110.44001 24.453306 111.76 30 111.76 c
+38.640041 111.76 45.78664 108.64003 51.439999 102.4 c
+43.84 95.040001 l
+40.159981 99.360023 35.57336 101.52 30.08 101.52 c
+26.506649 101.52 23.253347 100.70667 20.32 99.080002 c
+17.386652 97.453323 15.080009 95.146683 13.4 92.160004 c
+11.719992 89.173317 10.88 85.733353 10.88 81.839996 c
+10.88 77.946648 11.719992 74.506683 13.4 71.519997 c
+15.080009 68.533318 17.386652 66.226677 20.32 64.599998 c
+23.253347 62.973324 26.506649 62.16 30.08 62.16 c
+36.106697 62.16 41.146645 64.666641 45.200001 69.68 c
+52.880001 62.400002 l
+50.053318 58.986649 46.706684 56.386677 42.84 54.599998 c
+38.973312 52.813324 34.693356 51.919998 30 51.919998 c
+h
+68.559998 51.919998 m
+63.653309 51.919998 59.920013 53.439983 57.360001 56.48 c
+54.799988 59.520016 53.52 63.759972 53.52 69.199997 c
+53.52 94 l
+64 94 l
+64 70.480003 l
+64 67.70665 64.666656 65.53334 66 63.959999 c
+67.333344 62.386658 69.093323 61.599998 71.279999 61.599998 c
+74.266678 61.599998 76.639992 62.693321 78.400002 64.879997 c
+80.160011 67.066681 81.040001 69.839981 81.040001 73.199997 c
+81.040001 94 l
+91.519997 94 l
+91.519997 53.200001 l
+81.68 53.200001 l
+81.68 58.32 l
+81.040001 58.32 l
+79.813324 56.346657 78.093346 54.786671 75.879997 53.639999 c
+73.666656 52.493328 71.226677 51.919998 68.559998 51.919998 c
+h
+110.48 51.919998 m
+105.51997 51.919998 101.50668 52.933323 98.440002 54.959999 c
+95.373322 56.986675 93.226669 59.626652 92 62.880001 c
+101.36 66.959999 l
+102.21334 65.039993 103.42666 63.58667 105 62.599998 c
+106.57334 61.613327 108.39999 61.119999 110.48 61.119999 c
+112.40001 61.119999 114 61.426662 115.28 62.040001 c
+116.56001 62.653336 117.2 63.653328 117.2 65.040001 c
+117.2 66.373337 116.61334 67.373329 115.44 68.040001 c
+114.26666 68.706673 112.50668 69.306664 110.16 69.839996 c
+105.36 70.879997 l
+102.05331 71.68 99.306679 73.133324 97.120003 75.239998 c
+94.933319 77.34668 93.839996 79.97332 93.839996 83.120003 c
+93.839996 85.466675 94.546661 87.573326 95.959999 89.440002 c
+97.373337 91.306679 99.29332 92.746658 101.72 93.760002 c
+104.14668 94.773338 106.82665 95.279999 109.76 95.279999 c
+118.18671 95.279999 123.81332 92.32003 126.64 86.400002 c
+117.68 82.480003 l
+116.07999 85.360016 113.52002 86.800003 110 86.800003 c
+108.18666 86.800003 106.74667 86.466667 105.68 85.800003 c
+104.61333 85.133331 104.08 84.293335 104.08 83.279999 c
+104.08 81.359993 105.89332 79.920006 109.52 78.959999 c
+115.52 77.519997 l
+119.57336 76.50666 122.62666 74.960007 124.68 72.879997 c
+126.73335 70.799988 127.76 68.240013 127.76 65.199997 c
+127.76 62.586655 127 60.279999 125.48 58.279999 c
+123.95999 56.279999 121.88001 54.720005 119.24 53.599998 c
+116.59998 52.479996 113.68002 51.919998 110.48 51.919998 c
+h
+146.32001 52.560001 m
+144.29332 52.560001 142.42668 52.866665 140.72 53.48 c
+139.01332 54.093338 137.62668 54.933327 136.56 56 c
+134.05331 58.400013 132.8 61.813313 132.8 66.239998 c
+132.8 85.040001 l
+125.68 85.040001 l
+125.68 94 l
+132.8 94 l
+132.8 105.52 l
+143.28 105.52 l
+143.28 94 l
+153.28 94 l
+153.28 85.040001 l
+143.28 85.040001 l
+143.28 68.160004 l
+143.28 66.079987 143.73332 64.58667 144.64 63.68 c
+145.38667 62.826664 146.66666 62.400002 148.48 62.400002 c
+149.49333 62.400002 150.33333 62.533333 151 62.799999 c
+151.66667 63.066669 152.53333 63.52 153.60001 64.160004 c
+153.60001 53.919998 l
+151.30666 53.013329 148.88002 52.560001 146.32001 52.560001 c
+h
+173.67999 51.919998 m
+169.46664 51.919998 165.70668 52.866657 162.39999 54.759998 c
+159.09332 56.653343 156.52 59.239983 154.67999 62.52 c
+152.84 65.800018 151.92 69.493309 151.92 73.599998 c
+151.92 77.653351 152.84 81.333313 154.67999 84.639999 c
+156.52 87.946686 159.09332 90.546654 162.39999 92.440002 c
+165.70668 94.333344 169.46664 95.279999 173.67999 95.279999 c
+177.84003 95.279999 181.57332 94.333344 184.88 92.440002 c
+188.18668 90.546654 190.75999 87.946686 192.60001 84.639999 c
+194.44 81.333313 195.36 77.653351 195.36 73.599998 c
+195.36 69.493309 194.44 65.800018 192.60001 62.52 c
+190.75999 59.239983 188.18668 56.653343 184.88 54.759998 c
+181.57332 52.866657 177.84003 51.919998 173.67999 51.919998 c
+h
+173.67999 61.599998 m
+175.70668 61.599998 177.57332 62.079994 179.28 63.040001 c
+180.98668 64.000008 182.34666 65.386658 183.36 67.199997 c
+184.37334 69.013344 184.88 71.146652 184.88 73.599998 c
+184.88 76.000015 184.37334 78.106659 183.36 79.919998 c
+182.34666 81.733345 180.98668 83.119995 179.28 84.080002 c
+177.57332 85.040009 175.70668 85.519997 173.67999 85.519997 c
+171.65332 85.519997 169.78668 85.040009 168.08 84.080002 c
+166.37332 83.119995 165 81.733345 163.96001 79.919998 c
+162.92 78.106659 162.39999 76.000015 162.39999 73.599998 c
+162.39999 71.199989 162.92 69.080009 163.96001 67.239998 c
+165 65.399994 166.37332 64.000008 168.08 63.040001 c
+169.78668 62.079994 171.65332 61.599998 173.67999 61.599998 c
+h
+196.16 94 m
+206 94 l
+206 88.879997 l
+206.64 88.879997 l
+207.92001 90.85334 209.63998 92.41333 211.8 93.559998 c
+213.96001 94.706673 216.37332 95.279999 219.03999 95.279999 c
+221.92001 95.279999 224.42665 94.600006 226.56 93.239998 c
+228.69334 91.87999 230.21333 90.160011 231.12 88.080002 c
+232.45334 90.213341 234.27998 91.946663 236.60001 93.279999 c
+238.92001 94.613342 241.65332 95.279999 244.8 95.279999 c
+249.44002 95.279999 252.97333 93.853348 255.39999 91 c
+257.82669 88.146652 259.04001 84.293358 259.04001 79.440002 c
+259.04001 53.200001 l
+248.64 53.200001 l
+248.64 77.519997 l
+248.64 80.080009 248.04001 82.053329 246.84 83.440002 c
+245.64 84.826675 243.97334 85.519997 241.84 85.519997 c
+239.11998 85.519997 236.94667 84.44001 235.32001 82.279999 c
+233.69333 80.119987 232.88 77.279999 232.88 73.760002 c
+232.88 53.200001 l
+222.39999 53.200001 l
+222.39999 77.519997 l
+222.39999 80.080009 221.77335 82.053329 220.52 83.440002 c
+219.26666 84.826675 217.49335 85.519997 215.2 85.519997 c
+212.63998 85.519997 210.57333 84.44001 209 82.279999 c
+207.42667 80.119987 206.64 77.279999 206.64 73.760002 c
+206.64 53.200001 l
+196.16 53.200001 l
+196.16 94 l
+h
+281.76001 51.919998 m
+277.70663 51.919998 274.05334 52.853325 270.79999 54.720001 c
+267.54666 56.586678 265 59.159985 263.16 62.439999 c
+261.31998 65.720016 260.39999 69.413315 260.39999 73.519997 c
+260.39999 77.413353 261.30667 81.026649 263.12 84.360001 c
+264.93335 87.693352 267.43997 90.346657 270.64001 92.32 c
+273.84003 94.293343 277.4133 95.279999 281.35999 95.279999 c
+285.57336 95.279999 289.19998 94.373344 292.23999 92.559998 c
+295.28003 90.746658 297.58667 88.266685 299.16 85.120003 c
+300.73334 81.97332 301.51999 78.480019 301.51999 74.639999 c
+301.51999 73.41333 301.44 72.240005 301.28 71.120003 c
+270.64001 71.120003 l
+271.17334 67.866653 272.46664 65.400009 274.51999 63.720001 c
+276.57333 62.039993 279.03998 61.200001 281.92001 61.200001 c
+284.32001 61.200001 286.38666 61.719994 288.12 62.759998 c
+289.85333 63.800007 291.22665 65.199989 292.23999 66.959999 c
+300.72 62.799999 l
+296.55997 55.546631 290.24005 51.919998 281.76001 51.919998 c
+h
+291.44 78.559998 m
+291.33334 79.840004 290.86667 81.106659 290.04001 82.360001 c
+289.21332 83.613342 288.06668 84.653328 286.60001 85.480003 c
+285.13333 86.306671 283.41333 86.720001 281.44 86.720001 c
+278.93332 86.720001 276.78668 85.986671 275 84.519997 c
+273.21332 83.053329 271.92001 81.066681 271.12 78.559998 c
+291.44 78.559998 l
+h
+303.20001 94 m
+313.04001 94 l
+313.04001 88.559998 l
+313.67999 88.559998 l
+314.69333 90.480011 316.26666 92.066658 318.39999 93.32 c
+320.53336 94.573341 322.87997 95.199997 325.44 95.199997 c
+327.30667 95.199997 329.01334 94.90667 330.56 94.32 c
+330.56 83.839996 l
+329.12 84.373337 327.90668 84.760002 326.92001 85 c
+325.93332 85.239998 324.88 85.360001 323.76001 85.360001 c
+320.66666 85.360001 318.21335 84.240013 316.39999 82 c
+314.58667 79.759987 313.67999 76.93335 313.67999 73.519997 c
+313.67999 53.200001 l
+303.20001 53.200001 l
+303.20001 94 l
+h
+359.60001 51.919998 m
+354.58664 51.919998 350.16003 53.333321 346.32001 56.16 c
+342.47998 58.986679 339.78668 62.986641 338.23999 68.160004 c
+348.39999 72.160004 l
+349.20001 69.119987 350.56 66.693344 352.48001 64.879997 c
+354.40002 63.066658 356.79999 62.16 359.67999 62.16 c
+362.08002 62.16 364.13333 62.759998 365.84 63.959999 c
+367.54666 65.160004 368.39999 66.826653 368.39999 68.959999 c
+368.39999 71.093346 367.58667 72.839996 365.95999 74.199997 c
+364.33331 75.560005 361.44003 77.013329 357.28 78.559998 c
+353.76001 79.839996 l
+350.07999 81.120003 346.93335 83.079987 344.32001 85.720001 c
+341.70667 88.360016 340.39999 91.679977 340.39999 95.68 c
+340.39999 98.666679 341.17334 101.38666 342.72 103.84 c
+344.26666 106.29334 346.45331 108.22666 349.28 109.64 c
+352.10669 111.05334 355.30664 111.76 358.88 111.76 c
+364.05334 111.76 368.13333 110.54668 371.12 108.12 c
+374.10669 105.69332 376.16 102.85335 377.28 99.599998 c
+367.76001 95.599998 l
+367.17334 97.360008 366.14667 98.839996 364.67999 100.04 c
+363.21332 101.24001 361.33334 101.84 359.04001 101.84 c
+356.69333 101.84 354.76001 101.29334 353.23999 100.2 c
+351.72 99.106659 350.95999 97.680008 350.95999 95.919998 c
+350.95999 94.213326 351.67999 92.760002 353.12 91.559998 c
+354.56 90.359993 356.93332 89.200005 360.23999 88.080002 c
+363.84 86.879997 l
+368.80002 85.173325 372.59998 82.920013 375.23999 80.120003 c
+377.88 77.319984 379.20001 73.653358 379.20001 69.120003 c
+379.20001 65.38665 378.23999 62.226681 376.32001 59.639999 c
+374.39999 57.053322 371.93335 55.120007 368.92001 53.84 c
+365.90665 52.559994 362.80002 51.919998 359.60001 51.919998 c
+h
+401.12 51.919998 m
+396.90665 51.919998 393.1467 52.866657 389.84 54.759998 c
+386.53333 56.653343 383.96002 59.239983 382.12 62.52 c
+380.28 65.800018 379.35999 69.493309 379.35999 73.599998 c
+379.35999 77.653351 380.28 81.333313 382.12 84.639999 c
+383.96002 87.946686 386.53333 90.546654 389.84 92.440002 c
+393.1467 94.333344 396.90665 95.279999 401.12 95.279999 c
+405.28003 95.279999 409.01331 94.333344 412.32001 92.440002 c
+415.62668 90.546654 418.19998 87.946686 420.04001 84.639999 c
+421.88 81.333313 422.79999 77.653351 422.79999 73.599998 c
+422.79999 69.493309 421.88 65.800018 420.04001 62.52 c
+418.19998 59.239983 415.62668 56.653343 412.32001 54.759998 c
+409.01331 52.866657 405.28003 51.919998 401.12 51.919998 c
+h
+401.12 61.599998 m
+403.14667 61.599998 405.01334 62.079994 406.72 63.040001 c
+408.42667 64.000008 409.78665 65.386658 410.79999 67.199997 c
+411.81332 69.013344 412.32001 71.146652 412.32001 73.599998 c
+412.32001 76.000015 411.81332 78.106659 410.79999 79.919998 c
+409.78665 81.733345 408.42667 83.119995 406.72 84.080002 c
+405.01334 85.040009 403.14667 85.519997 401.12 85.519997 c
+399.09332 85.519997 397.22668 85.040009 395.51999 84.080002 c
+393.81332 83.119995 392.44 81.733345 391.39999 79.919998 c
+390.35999 78.106659 389.84 76.000015 389.84 73.599998 c
+389.84 71.199989 390.35999 69.080009 391.39999 67.239998 c
+392.44 65.399994 393.81332 64.000008 395.51999 63.040001 c
+397.22668 62.079994 399.09332 61.599998 401.12 61.599998 c
+h
+424 110.48 m
+434.48001 110.48 l
+434.48001 53.200001 l
+424 53.200001 l
+424 110.48 l
+h
+453.12 51.919998 m
+448.21332 51.919998 444.48001 53.439983 441.92001 56.48 c
+439.35999 59.520016 438.07999 63.759972 438.07999 69.199997 c
+438.07999 94 l
+448.56 94 l
+448.56 70.480003 l
+448.56 67.70665 449.22665 65.53334 450.56 63.959999 c
+451.89334 62.386658 453.65332 61.599998 455.84 61.599998 c
+458.82669 61.599998 461.19998 62.693321 462.95999 64.879997 c
+464.72 67.066681 465.60001 69.839981 465.60001 73.199997 c
+465.60001 94 l
+476.07999 94 l
+476.07999 53.200001 l
+466.23999 53.200001 l
+466.23999 58.32 l
+465.60001 58.32 l
+464.37332 56.346657 462.65335 54.786671 460.44 53.639999 c
+458.22665 52.493328 455.78668 51.919998 453.12 51.919998 c
+h
+498.07999 52.560001 m
+496.05331 52.560001 494.18668 52.866665 492.48001 53.48 c
+490.77332 54.093338 489.38666 54.933327 488.32001 56 c
+485.81332 58.400013 484.56 61.813313 484.56 66.239998 c
+484.56 85.040001 l
+477.44 85.040001 l
+477.44 94 l
+484.56 94 l
+484.56 105.52 l
+495.04001 105.52 l
+495.04001 94 l
+505.04001 94 l
+505.04001 85.040001 l
+495.04001 85.040001 l
+495.04001 68.160004 l
+495.04001 66.079987 495.49332 64.58667 496.39999 63.68 c
+497.14667 62.826664 498.42667 62.400002 500.23999 62.400002 c
+501.25333 62.400002 502.09332 62.533333 502.76001 62.799999 c
+503.42667 63.066669 504.29333 63.52 505.35999 64.160004 c
+505.35999 53.919998 l
+503.06665 53.013329 500.64001 52.560001 498.07999 52.560001 c
+h
+513.67999 98.480003 m
+511.81332 98.480003 510.21335 99.14666 508.88 100.48 c
+507.54666 101.81334 506.88 103.41332 506.88 105.28 c
+506.88 107.14668 507.54666 108.73333 508.88 110.04 c
+510.21335 111.34667 511.81332 112 513.67999 112 c
+515.54669 112 517.1333 111.34667 518.44 110.04 c
+519.74664 108.73333 520.40002 107.14668 520.40002 105.28 c
+520.40002 103.41332 519.74664 101.81334 518.44 100.48 c
+517.1333 99.14666 515.54669 98.480003 513.67999 98.480003 c
+h
+508.39999 94 m
+518.88 94 l
+518.88 53.200001 l
+508.39999 53.200001 l
+508.39999 94 l
+h
+542.56 51.919998 m
+538.34662 51.919998 534.58667 52.866657 531.28003 54.759998 c
+527.97333 56.653343 525.40002 59.239983 523.56 62.52 c
+521.71997 65.800018 520.79999 69.493309 520.79999 73.599998 c
+520.79999 77.653351 521.71997 81.333313 523.56 84.639999 c
+525.40002 87.946686 527.97333 90.546654 531.28003 92.440002 c
+534.58667 94.333344 538.34662 95.279999 542.56 95.279999 c
+546.72003 95.279999 550.45331 94.333344 553.76001 92.440002 c
+557.06671 90.546654 559.64001 87.946686 561.47998 84.639999 c
+563.32001 81.333313 564.23999 77.653351 564.23999 73.599998 c
+564.23999 69.493309 563.32001 65.800018 561.47998 62.52 c
+559.64001 59.239983 557.06671 56.653343 553.76001 54.759998 c
+550.45331 52.866657 546.72003 51.919998 542.56 51.919998 c
+h
+542.56 61.599998 m
+544.58667 61.599998 546.45331 62.079994 548.15997 63.040001 c
+549.8667 64.000008 551.22668 65.386658 552.23999 67.199997 c
+553.25336 69.013344 553.76001 71.146652 553.76001 73.599998 c
+553.76001 76.000015 553.25336 78.106659 552.23999 79.919998 c
+551.22668 81.733345 549.8667 83.119995 548.15997 84.080002 c
+546.45331 85.040009 544.58667 85.519997 542.56 85.519997 c
+540.53333 85.519997 538.66669 85.040009 536.96002 84.080002 c
+535.2533 83.119995 533.88 81.733345 532.84003 79.919998 c
+531.79999 78.106659 531.28003 76.000015 531.28003 73.599998 c
+531.28003 71.199989 531.79999 69.080009 532.84003 67.239998 c
+533.88 65.399994 535.2533 64.000008 536.96002 63.040001 c
+538.66669 62.079994 540.53333 61.599998 542.56 61.599998 c
+h
+565.03998 94 m
+574.88 94 l
+574.88 88.879997 l
+575.52002 88.879997 l
+576.74664 90.85334 578.47998 92.41333 580.71997 93.559998 c
+582.96002 94.706673 585.38666 95.279999 588 95.279999 c
+592.90668 95.279999 596.64001 93.786682 599.20001 90.800003 c
+601.76001 87.813316 603.03998 83.73336 603.03998 78.559998 c
+603.03998 53.200001 l
+592.56 53.200001 l
+592.56 77.279999 l
+592.56 79.893349 591.89331 81.919991 590.56 83.360001 c
+589.22668 84.800011 587.35999 85.519997 584.96002 85.519997 c
+582.1333 85.519997 579.85333 84.426674 578.12 82.239998 c
+576.38666 80.053322 575.52002 77.306686 575.52002 74 c
+575.52002 53.200001 l
+565.03998 53.200001 l
+565.03998 94 l
+h
+621.67999 51.919998 m
+616.71997 51.919998 612.70667 52.933323 609.64001 54.959999 c
+606.5733 56.986675 604.4267 59.626652 603.20001 62.880001 c
+612.56 66.959999 l
+613.41333 65.039993 614.62665 63.58667 616.20001 62.599998 c
+617.77332 61.613327 619.59998 61.119999 621.67999 61.119999 c
+623.60004 61.119999 625.20001 61.426662 626.47998 62.040001 c
+627.76001 62.653336 628.40002 63.653328 628.40002 65.040001 c
+628.40002 66.373337 627.81335 67.373329 626.64001 68.040001 c
+625.46667 68.706673 623.70667 69.306664 621.35999 69.839996 c
+616.56 70.879997 l
+613.2533 71.68 610.50665 73.133324 608.32001 75.239998 c
+606.1333 77.34668 605.03998 79.97332 605.03998 83.120003 c
+605.03998 85.466675 605.74664 87.573326 607.15997 89.440002 c
+608.57336 91.306679 610.49335 92.746658 612.91998 93.760002 c
+615.34668 94.773338 618.02667 95.279999 620.96002 95.279999 c
+629.38672 95.279999 635.01331 92.32003 637.84003 86.400002 c
+628.88 82.480003 l
+627.27997 85.360016 624.72003 86.800003 621.20001 86.800003 c
+619.38666 86.800003 617.94666 86.466667 616.88 85.800003 c
+615.81335 85.133331 615.28003 84.293335 615.28003 83.279999 c
+615.28003 81.359993 617.09332 79.920006 620.71997 78.959999 c
+626.71997 77.519997 l
+630.77338 76.50666 633.82666 74.960007 635.88 72.879997 c
+637.93335 70.799988 638.96002 68.240013 638.96002 65.199997 c
+638.96002 62.586655 638.20001 60.279999 636.67999 58.279999 c
+635.15997 56.279999 633.08002 54.720005 630.44 53.599998 c
+627.79999 52.479996 624.88 51.919998 621.67999 51.919998 c
+h
+W
+0 0 640 370 rc
+-10 122 m
+648.96002 122 l
+648.96002 41.919998 l
+-10 41.919998 l
+h
+f
+Q
+q
+68 23.488001 m
+81.248001 23.488001 l
+81.248001 20.896 l
+70.688004 20.896 l
+70.688004 13.312 l
+80.223999 13.312 l
+80.223999 10.752 l
+70.688004 10.752 l
+70.688004 3.168 l
+81.248001 3.168 l
+81.248001 0.57599998 l
+68 0.57599998 l
+68 23.488001 l
+h
+115.632 23.488001 m
+118.96 23.488001 l
+130.448 5.2480001 l
+130.576 5.2480001 l
+130.448 9.6639996 l
+130.448 23.488001 l
+133.168 23.488001 l
+133.168 0.57599998 l
+130.35201 0.57599998 l
+118.32 19.68 l
+118.192 19.68 l
+118.32 15.264 l
+118.32 0.57599998 l
+115.632 0.57599998 l
+115.632 23.488001 l
+h
+178.72 0.064000003 m
+176.56532 0.064000003 174.58134 0.58666146 172.76801 1.632 c
+170.95465 2.6773386 169.51468 4.1173244 168.448 5.9520001 c
+167.38133 7.7866759 166.84801 9.8133221 166.84801 12.032 c
+166.84801 14.250678 167.38133 16.277325 168.448 18.112 c
+169.51468 19.946676 170.95465 21.386662 172.76801 22.431999 c
+174.58134 23.477339 176.56532 24 178.72 24 c
+180.40533 24 181.98932 23.701336 183.472 23.104 c
+184.95468 22.506664 186.17599 21.664005 187.136 20.576 c
+185.18401 18.624001 l
+184.45866 19.520004 183.53067 20.207998 182.39999 20.688 c
+181.26933 21.168003 180.05334 21.408001 178.752 21.408001 c
+177.13066 21.408001 175.62134 21.018671 174.224 20.24 c
+172.82666 19.461329 171.70667 18.362675 170.864 16.944 c
+170.02133 15.525326 169.60001 13.888009 169.60001 12.032 c
+169.60001 10.175991 170.02133 8.5386734 170.864 7.1199999 c
+171.70667 5.7013264 172.83199 4.6026707 174.24001 3.8239999 c
+175.64801 3.0453293 177.15199 2.6559999 178.752 2.6559999 c
+180.28801 2.6559999 181.57333 2.8959975 182.608 3.3759999 c
+183.64267 3.8560023 184.53333 4.4906626 185.28 5.2800002 c
+185.83467 5.8773365 186.28267 6.5973291 186.62399 7.4400001 c
+186.96533 8.282671 187.17867 9.2159948 187.26401 10.24 c
+178.784 10.24 l
+178.784 12.768 l
+189.79201 12.768 l
+189.89867 12.170664 189.952 11.616003 189.952 11.104 c
+189.952 9.6959934 189.728 8.3253403 189.28 6.9920001 c
+188.832 5.6586599 188.11734 4.4906716 187.136 3.4879999 c
+185.02399 1.2053219 182.21869 0.064000003 178.72 0.064000003 c
+h
+223.98399 23.488001 m
+226.672 23.488001 l
+226.672 0.57599998 l
+223.98399 0.57599998 l
+223.98399 23.488001 l
+h
+261.79199 23.488001 m
+265.12 23.488001 l
+276.608 5.2480001 l
+276.73599 5.2480001 l
+276.608 9.6639996 l
+276.608 23.488001 l
+279.328 23.488001 l
+279.328 0.57599998 l
+276.51199 0.57599998 l
+264.48001 19.68 l
+264.35199 19.68 l
+264.48001 15.264 l
+264.48001 0.57599998 l
+261.79199 0.57599998 l
+261.79199 23.488001 l
+h
+314.448 23.488001 m
+327.69601 23.488001 l
+327.69601 20.896 l
+317.13599 20.896 l
+317.13599 13.312 l
+326.672 13.312 l
+326.672 10.752 l
+317.13599 10.752 l
+317.13599 3.168 l
+327.69601 3.168 l
+327.69601 0.57599998 l
+314.448 0.57599998 l
+314.448 23.488001 l
+h
+362.07999 23.488001 m
+375.328 23.488001 l
+375.328 20.896 l
+364.76801 20.896 l
+364.76801 13.312 l
+374.30399 13.312 l
+374.30399 10.752 l
+364.76801 10.752 l
+364.76801 3.168 l
+375.328 3.168 l
+375.328 0.57599998 l
+362.07999 0.57599998 l
+362.07999 23.488001 l
+h
+409.71201 23.488001 m
+417.45599 23.488001 l
+418.71466 23.488001 419.888 23.200003 420.97601 22.624001 c
+422.064 22.047997 422.93332 21.242672 423.58401 20.208 c
+424.23468 19.173328 424.56 18.005341 424.56 16.704 c
+424.56 15.637328 424.32001 14.645338 423.84 13.728 c
+423.35999 12.810662 422.69867 12.042669 421.85599 11.424 c
+421.01334 10.80533 420.08002 10.389335 419.056 10.176 c
+418.992 10.08 l
+425.45599 0.704 l
+425.45599 0.57599998 l
+422.25601 0.57599998 l
+416.01599 9.9200001 l
+412.39999 9.9200001 l
+412.39999 0.57599998 l
+409.71201 0.57599998 l
+409.71201 23.488001 l
+h
+417.29599 12.448 m
+418.08533 12.448 418.82666 12.629332 419.51999 12.992 c
+420.21335 13.354669 420.76801 13.86133 421.18399 14.512 c
+421.60001 15.16267 421.80801 15.89333 421.80801 16.704 c
+421.80801 17.408003 421.62668 18.079996 421.26401 18.719999 c
+420.90134 19.360003 420.39468 19.882664 419.74399 20.288 c
+419.09332 20.693335 418.34134 20.896 417.48801 20.896 c
+412.39999 20.896 l
+412.39999 12.448 l
+417.29599 12.448 l
+h
+458.46399 23.488001 m
+461.15201 23.488001 l
+461.15201 0.57599998 l
+458.46399 0.57599998 l
+458.46399 23.488001 l
+h
+496.272 23.488001 m
+499.60001 23.488001 l
+511.08801 5.2480001 l
+511.216 5.2480001 l
+511.08801 9.6639996 l
+511.08801 23.488001 l
+513.80798 23.488001 l
+513.80798 0.57599998 l
+510.992 0.57599998 l
+498.95999 19.68 l
+498.832 19.68 l
+498.95999 15.264 l
+498.95999 0.57599998 l
+496.272 0.57599998 l
+496.272 23.488001 l
+h
+559.35999 0.064000003 m
+557.20532 0.064000003 555.22131 0.58666146 553.40802 1.632 c
+551.59467 2.6773386 550.15466 4.1173244 549.08801 5.9520001 c
+548.0213 7.7866759 547.48798 9.8133221 547.48798 12.032 c
+547.48798 14.250678 548.0213 16.277325 549.08801 18.112 c
+550.15466 19.946676 551.59467 21.386662 553.40802 22.431999 c
+555.22131 23.477339 557.20532 24 559.35999 24 c
+561.04535 24 562.62933 23.701336 564.112 23.104 c
+565.59467 22.506664 566.81598 21.664005 567.776 20.576 c
+565.82397 18.624001 l
+565.09863 19.520004 564.17065 20.207998 563.03998 20.688 c
+561.9093 21.168003 560.69336 21.408001 559.39203 21.408001 c
+557.77063 21.408001 556.26135 21.018671 554.86401 20.24 c
+553.46667 19.461329 552.34668 18.362675 551.50403 16.944 c
+550.66132 15.525326 550.23999 13.888009 550.23999 12.032 c
+550.23999 10.175991 550.66132 8.5386734 551.50403 7.1199999 c
+552.34668 5.7013264 553.47198 4.6026707 554.88 3.8239999 c
+556.28802 3.0453293 557.79199 2.6559999 559.39203 2.6559999 c
+560.92798 2.6559999 562.21332 2.8959975 563.24799 3.3759999 c
+564.28265 3.8560023 565.17334 4.4906626 565.91998 5.2800002 c
+566.47467 5.8773365 566.92267 6.5973291 567.26398 7.4400001 c
+567.60535 8.282671 567.81866 9.2159948 567.90399 10.24 c
+559.42401 10.24 l
+559.42401 12.768 l
+570.43201 12.768 l
+570.5387 12.170664 570.59198 11.616003 570.59198 11.104 c
+570.59198 9.6959934 570.36798 8.3253403 569.91998 6.9920001 c
+569.47198 5.6586599 568.75732 4.4906716 567.776 3.4879999 c
+565.664 1.2053219 562.8587 0.064000003 559.35999 0.064000003 c
+h
+W
+0 0 640 370 rc
+58 34 m
+580.59198 34 l
+580.59198 -9.9359999 l
+58 -9.9359999 l
+h
+f
+Q
+0.43529412 0.45882353 0.45490196 sc
+q
+188 338 m
+220 338 l
+225.52284 338 230 333.52286 230 328 c
+230 322.47714 225.52284 318 220 318 c
+188 318 l
+182.47716 318 178 322.47714 178 328 c
+178 333.52286 182.47716 338 188 338 c
+h
+W*
+0 0 640 370 rc
+168 348 m
+240 348 l
+240 308 l
+168 308 l
+h
+f
+Q
+0.98431373 0.73725492 0.023529412 sc
+q
+248 338 m
+410 338 l
+415.52286 338 420 333.52286 420 328 c
+420 322.47714 415.52286 318 410 318 c
+248 318 l
+242.47716 318 238 322.47714 238 328 c
+238 333.52286 242.47716 338 248 338 c
+h
+W*
+0 0 640 370 rc
+228 348 m
+430 348 l
+430 308 l
+228 308 l
+h
+f
+Q
+0.43529412 0.45882353 0.45490196 sc
+q
+188 210 m
+250 210 l
+255.52284 210 260 205.52284 260 200 c
+260 194.47716 255.52284 190 250 190 c
+188 190 l
+182.47716 190 178 194.47716 178 200 c
+178 205.52284 182.47716 210 188 210 c
+h
+W*
+0 0 640 370 rc
+168 220 m
+270 220 l
+270 180 l
+168 180 l
+h
+f
+Q
+0.91764706 0.26274511 0.20392157 sc
+q
+168 306 m
+292 306 l
+297.52286 306 302 301.52286 302 296 c
+302 290.47714 297.52286 286 292 286 c
+168 286 l
+162.47716 286 158 290.47714 158 296 c
+158 301.52286 162.47716 306 168 306 c
+h
+W*
+0 0 640 370 rc
+148 316 m
+312 316 l
+312 276 l
+148 276 l
+h
+f
+Q
+q
+168 370 m
+258 370 l
+263.52286 370 268 365.52286 268 360 c
+268 354.47714 263.52286 350 258 350 c
+168 350 l
+162.47716 350 158 354.47714 158 360 c
+158 365.52286 162.47716 370 168 370 c
+h
+W*
+0 0 640 370 rc
+148 380 m
+278 380 l
+278 340 l
+148 340 l
+h
+f
+Q
+0.20392157 0.65882355 0.32156864 sc
+q
+188 274 m
+312 274 l
+317.52286 274 322 269.52286 322 264 c
+322 258.47714 317.52286 254 312 254 c
+188 254 l
+182.47716 254 178 258.47714 178 264 c
+178 269.52286 182.47716 274 188 274 c
+h
+W*
+0 0 640 370 rc
+168 284 m
+332 284 l
+332 244 l
+168 244 l
+h
+f
+Q
+q
+340 274 m
+392 274 l
+397.52286 274 402 269.52286 402 264 c
+402 258.47714 397.52286 254 392 254 c
+340 254 l
+334.47714 254 330 258.47714 330 264 c
+330 269.52286 334.47714 274 340 274 c
+h
+W*
+0 0 640 370 rc
+320 284 m
+412 284 l
+412 244 l
+320 244 l
+h
+f
+Q
+0.43529412 0.45882353 0.45490196 sc
+q
+278 210 m
+300 210 l
+305.52286 210 310 205.52284 310 200 c
+310 194.47716 305.52286 190 300 190 c
+278 190 l
+272.47714 190 268 194.47716 268 200 c
+268 205.52284 272.47714 210 278 210 c
+h
+W*
+0 0 640 370 rc
+258 220 m
+320 220 l
+320 180 l
+258 180 l
+h
+f
+Q
+0.20392157 0.65882355 0.32156864 sc
+q
+328 210 m
+452 210 l
+457.52286 210 462 205.52284 462 200 c
+462 194.47716 457.52286 190 452 190 c
+328 190 l
+322.47714 190 318 194.47716 318 200 c
+318 205.52284 322.47714 210 328 210 c
+h
+W*
+0 0 640 370 rc
+308 220 m
+472 220 l
+472 180 l
+308 180 l
+h
+f
+Q
+0.25490198 0.52156866 0.95686275 sc
+q
+188 242 m
+326 242 l
+331.52286 242 336 237.52284 336 232 c
+336 226.47716 331.52286 222 326 222 c
+188 222 l
+182.47716 222 178 226.47716 178 232 c
+178 237.52284 182.47716 242 188 242 c
+h
+W*
+0 0 640 370 rc
+168 252 m
+346 252 l
+346 212 l
+168 212 l
+h
+f
+Q
+q
+354 242 m
+400 242 l
+405.52286 242 410 237.52284 410 232 c
+410 226.47716 405.52286 222 400 222 c
+354 222 l
+348.47714 222 344 226.47716 344 232 c
+344 237.52284 348.47714 242 354 242 c
+h
+W*
+0 0 640 370 rc
+334 252 m
+420 252 l
+420 212 l
+334 212 l
+h
+f
+ep
+end
+%%Trailer
+%%EOF
