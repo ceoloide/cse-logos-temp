@@ -2,7 +2,7 @@
 
 > The CSE role is an amazing gig, but it's intricate and nuanced. It's a hybrid role that is part art and part science. To thrive in this job, you not only need strong technical skills, you need solid communication skills and business acumen to work with our customers and sales teams. Both sides of your brain are necessary to reach full potential.
 
-Alex Collins with assistance from Dario Cipolla, Brad Wilson
+Alex Collins with assistance from Dario Cipolla, Brad Wilson (@bradx3)
 
 ## What is the CSE role really?
 
